@@ -1,16 +1,27 @@
-# React + Vite
+# React Router and Axios Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Vite/React exercise combining navigation/routing helpers with Axios product requests and a rendered product list.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Use Node.js 24. From a clone of this repository:
 
-## React Compiler
+~~~sh
+cd ReactRout/my-app
+npm ci
+npm run dev
+~~~
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Open the URL printed by Vite. Run these commands inside this app directory:
 
-## Expanding the ESLint configuration
+~~~sh
+npm run lint
+npm run build
+npm run preview
+~~~
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Source and scope
+
+Start at [src/App.jsx](src/App.jsx) and [package.json](package.json). This is API/routing practice. It does not implement an authenticated store or real checkout; request behavior depends on the configured demo endpoint.
+
+The current package does not include an automated test script. Add behavioral tests around the main user interaction before treating the exercise as complete. The application was bootstrapped with Vite/React; retain library and source-design credits when extending it.

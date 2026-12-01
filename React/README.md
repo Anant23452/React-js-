@@ -1,12 +1,27 @@
-# React + Vite
+# React Component and State Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Vite/React sandbox for component composition, props, lists, forms, and state updates. The selected examples are composed in src/App.jsx.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Use Node.js 24. From a clone of this repository:
 
-## Expanding the ESLint configuration
+~~~sh
+cd React
+npm ci
+npm run dev
+~~~
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open the URL printed by Vite. Run these commands inside this app directory:
+
+~~~sh
+npm run lint
+npm run build
+npm run preview
+~~~
+
+## Source and scope
+
+Start at [src/App.jsx](src/App.jsx) and [package.json](package.json). This is a collection of exercises rather than one complete product. Some examples/imports are retained as work in progress; consult the root learning notes for context.
+
+The current package does not include an automated test script. Add behavioral tests around the main user interaction before treating the exercise as complete. The application was bootstrapped with Vite/React; retain library and source-design credits when extending it.
